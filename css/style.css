@@ -585,3 +585,31 @@ fieldset label { display: block; margin-bottom: var(--space-1); }
   border: 1px solid var(--color-border);
 }
 .secondary-button:hover { background: var(--color-accent-soft); }
+
+.catalog-status {
+  margin-block: var(--space-2);
+  padding: 0.6rem var(--space-2);
+  color: var(--color-muted);
+  font-weight: 700;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.catalog-status.loading {
+  color: #92400e;
+  background: #fef3c7;
+  border-color: #fcd34d;
+}
+
+.catalog-status.success {
+  color: #166534;
+  background: #dcfce7;
+  border-color: #86efac;
+}
+
+.catalog-status.error {
+  color: #991b1b;
+  background: #fee2e2;
+  border-color: #fca5a5;
+}

@@ -6,7 +6,7 @@
     <title>Produk Kopi Ku - Website UMKM</title>
     <link rel="stylesheet" href="css/style.css" />
     <link rel="icon" type="image/png" href="assets/images/favicon.png" />
-    <script src="js/app.js" defer></script>
+    <script type="module" src="js/catalog-api.js"></script>
   </head>
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
@@ -43,7 +43,9 @@
         <div class="section-heading">
           <p class="eyebrow">Katalog</p>
           <h2 id="produk-title">Katalog Produk Kopi Ku</h2>
-          <p id="produk-status" class="produk-status">Produk belum dimuat.</p>
+          <p id="catalog-status" class="catalog-status" aria-live="polite">Produk belum dimuat.</p>
+          <p id="produk-ringkasan">Menunggu data produk.</p>
+          <p id="produk-unggulan">Produk unggulan akan muncul setelah data dimuat.</p>
         </div>
 
         <div class="filter-bar" role="group" aria-label="Filter kategori produk">
@@ -54,7 +56,7 @@
           <button type="button" class="filter-button" data-filter="Aksesori">Aksesori</button>
         </div>
 
-        <div id="produk-grid" class="product-grid" aria-live="polite"></div>
+        <div id="produk-dinamis" class="js-product-grid"></div>
       </section>
 
       <section aria-labelledby="kategori-title">

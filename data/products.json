@@ -1,0 +1,65 @@
+[
+  {
+    "id": "kopi-tubruk-signature",
+    "name": "Kopi Tubruk Signature",
+    "category": "Kopi",
+    "price": 18000,
+    "stock": 12,
+    "featured": true,
+    "description": "Kopi klasik yang diseduh langsung, rasa kuat dengan aroma khas untuk memulai hari."
+  },
+  {
+    "id": "cold-brew-aren",
+    "name": "Cold Brew Aren",
+    "category": "Kopi",
+    "price": 22000,
+    "stock": 4,
+    "featured": true,
+    "description": "Kopi dingin diseduh perlahan, dipadukan manis gula aren yang seimbang."
+  },
+  {
+    "id": "coffee-latte",
+    "name": "Coffee Latte",
+    "category": "Kopi",
+    "price": 20000,
+    "stock": 15,
+    "featured": false,
+    "description": "Espresso lembut berpadu susu creamy, cocok untuk memulai aktivitas."
+  },
+  {
+    "id": "americano",
+    "name": "Americano",
+    "category": "Kopi",
+    "price": 15000,
+    "stock": 20,
+    "featured": false,
+    "description": "Espresso yang diseduh dengan air panas, rasa kopi kuat dan ringan di lidah."
+  },
+  {
+    "id": "caramel-macchiato",
+    "name": "Caramel Macchiato",
+    "category": "Kopi",
+    "price": 23000,
+    "stock": 0,
+    "featured": false,
+    "description": "Espresso dengan lapisan susu berbusa dan saus karamel yang manis legit."
+  },
+  {
+    "id": "matcha-latte",
+    "name": "Matcha Latte",
+    "category": "Non-Kopi",
+    "price": 22000,
+    "stock": 10,
+    "featured": false,
+    "description": "Bubuk matcha premium dipadukan susu lembut, rasa segar dan menenangkan."
+  },
+  {
+    "id": "paket-seduh-rumahan",
+    "name": "Paket Seduh Rumahan",
+    "category": "Bundling",
+    "price": 75000,
+    "stock": 0,
+    "featured": false,
+    "description": "Kopi 250 gram, filter, dan panduan seduh untuk pemula."
+  }
+]
