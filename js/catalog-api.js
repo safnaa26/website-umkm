@@ -44,49 +44,93 @@ function setStatus(state, message) {
 }
 
 function createProductCard(product) {
-  const card = document.createElement("article");
-  card.classList.add("js-product-card");
+  const column = document.createElement("article");
+  column.classList.add("col-md-6", "col-lg-4");
 
-  if (product.featured) {
+  const card = document.createElement("div");
+  card.classList.add("card", "product-card", "h-100", "shadow-sm");
+
+  if (product.image) {
+    const image = document.createElement("img");
+    image.classList.add("card-img-top");
+    image.src = product.image;
+    image.alt = product.imageAlt ?? product.name;
+    image.width = 640;
+    image.height = 640;
+    image.loading = "lazy";
+    card.append(image);
+  }
+
+  const body = document.createElement("div");
+  body.classList.add("card-body", "d-flex", "flex-column", "gap-2");
+
+  if (product.badge) {
     const badge = document.createElement("span");
-    badge.classList.add("product-badge");
-    badge.textContent = "Unggulan";
-    card.append(badge);
+    badge.classList.add("badge", "text-bg-warning", "align-self-start");
+    badge.textContent = product.badge;
+    body.append(badge);
   }
 
   const title = document.createElement("h3");
+  title.classList.add("h5", "card-title");
   title.textContent = product.name;
 
   const category = document.createElement("p");
-  category.classList.add("category-note");
+  category.classList.add("category-note", "mb-0");
   category.textContent = product.category;
 
   const description = document.createElement("p");
+  description.classList.add("card-text", "mb-0");
   description.textContent = product.description;
 
   const price = document.createElement("p");
-  price.classList.add("price");
+  price.classList.add("price", "mb-3");
   price.textContent = formatRupiah(product.price);
 
   const stock = document.createElement("span");
   const status = statusStok(product.stock);
-  stock.classList.add("stock-badge");
+  stock.classList.add("stock-badge", "align-self-start");
   if (status.className) {
     stock.classList.add(status.className);
   }
   stock.textContent = status.label;
 
-  card.append(title, category, description, price, stock);
-  return card;
+  const actions = document.createElement("div");
+  actions.classList.add("card-actions", "mt-auto");
+
+  const askLink = document.createElement("a");
+  askLink.classList.add("btn", "btn-primary");
+  askLink.href = "kontak.html";
+  const icon = document.createElement("i");
+  icon.classList.add("bi", "bi-chat-dots");
+  icon.setAttribute("aria-hidden", "true");
+  askLink.append(icon, " Tanya produk");
+
+  const priceLink = document.createElement("a");
+  priceLink.classList.add("btn", "btn-outline-secondary");
+  priceLink.href = "#harga-title";
+  priceLink.textContent = "Lihat tabel harga";
+
+  actions.append(askLink, priceLink);
+
+  body.append(title, category, description, price, stock, actions);
+  card.append(body);
+  column.append(card);
+  return column;
 }
 
 function createEmptyState() {
+  const wrapper = document.createElement("div");
+  wrapper.classList.add("col-12");
+
   const empty = document.createElement("p");
   empty.classList.add("empty-state");
   empty.textContent = products.length === 0
     ? "Belum ada produk pada data JSON."
     : `Belum ada produk pada kategori ${activeCategory}.`;
-  return empty;
+
+  wrapper.append(empty);
+  return wrapper;
 }
 
 function renderFeatured(items) {

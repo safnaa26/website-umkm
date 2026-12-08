@@ -6,7 +6,22 @@
     "price": 18000,
     "stock": 12,
     "featured": true,
-    "description": "Kopi klasik yang diseduh langsung, rasa kuat dengan aroma khas untuk memulai hari."
+    "badge": "Unggulan",
+    "description": "Kopi klasik yang diseduh langsung, rasa kuat dengan aroma khas untuk memulai hari.",
+    "image": "assets/images/kopitubruksignature.jpeg",
+    "imageAlt": "Secangkir Kopi Tubruk Signature dengan buih kopi khas"
+  },
+   {
+    "id": "matcha-latte",
+    "name": "Matcha Latte",
+    "category": "Non-Kopi",
+    "price": 22000,
+    "stock": 10,
+    "featured": false,
+    "badge": "Baru",
+    "description": "Bubuk matcha premium dipadukan susu lembut, rasa segar dan menenangkan.",
+    "image": "assets/images/matchalatte.jpeg",
+    "imageAlt": "Segelas Matcha Latte dengan latte art hati"
   },
   {
     "id": "cold-brew-aren",
@@ -15,7 +30,10 @@
     "price": 22000,
     "stock": 4,
     "featured": true,
-    "description": "Kopi dingin diseduh perlahan, dipadukan manis gula aren yang seimbang."
+    "badge": "Unggulan",
+    "description": "Kopi dingin diseduh perlahan, dipadukan manis gula aren yang seimbang.",
+    "image": "assets/images/coldbrewaren.jpeg",
+    "imageAlt": "Cold Brew Aren dituang dengan susu di gelas kaca"
   },
   {
     "id": "coffee-latte",
@@ -24,7 +42,9 @@
     "price": 20000,
     "stock": 15,
     "featured": false,
-    "description": "Espresso lembut berpadu susu creamy, cocok untuk memulai aktivitas."
+    "description": "Espresso lembut berpadu susu creamy, cocok untuk memulai aktivitas.",
+    "image": "assets/images/coffelatte.jpeg",
+    "imageAlt": "Secangkir Coffee Latte dengan latte art hati"
   },
   {
     "id": "americano",
@@ -33,7 +53,9 @@
     "price": 15000,
     "stock": 20,
     "featured": false,
-    "description": "Espresso yang diseduh dengan air panas, rasa kopi kuat dan ringan di lidah."
+    "description": "Espresso yang diseduh dengan air panas, rasa kopi kuat dan ringan di lidah.",
+    "image": "assets/images/americano.jpeg",
+    "imageAlt": "Secangkir Americano hasil seduhan pour-over"
   },
   {
     "id": "caramel-macchiato",
@@ -42,24 +64,52 @@
     "price": 23000,
     "stock": 0,
     "featured": false,
-    "description": "Espresso dengan lapisan susu berbusa dan saus karamel yang manis legit."
+    "description": "Espresso dengan lapisan susu berbusa dan saus karamel yang manis legit.",
+    "image": "assets/images/caramelmacchiato.jpeg",
+    "imageAlt": "Caramel Macchiato dengan lelehan karamel"
   },
   {
-    "id": "matcha-latte",
-    "name": "Matcha Latte",
-    "category": "Non-Kopi",
-    "price": 22000,
-    "stock": 10,
+    "id": "gantungan-kunci-kopi-ku",
+    "name": "Gantungan Kunci Kopi Ku",
+    "category": "Aksesori",
+    "price": 15000,
+    "stock": 30,
     "featured": false,
-    "description": "Bubuk matcha premium dipadukan susu lembut, rasa segar dan menenangkan."
+    "description": "Gantungan kunci akrilik bergambar gelas es kopi dengan logo Kopi Ku, ringan dan mudah dibawa.",
+    "image": "assets/images/ganci.jpeg",
+    "imageAlt": "Gantungan kunci akrilik berbentuk gelas es kopi dengan logo Kopi Ku"
   },
   {
+    "id": "totebag-kopi-ku",
+    "name": "Totebag Kopi Ku",
+    "category": "Aksesori",
+    "price": 45000,
+    "stock": 12,
+    "featured": false,
+    "description": "Tas belanja berdesain cokelat krem dengan logo Kopi Ku, praktis untuk dibawa sehari-hari.",
+    "image": "assets/images/totebag.jpeg",
+    "imageAlt": "Totebag Kopi Ku warna krem dan cokelat dengan tali kepang"
+  },
+  {
+    "id": "cangkir-kopi-ku",
+    "name": "Cangkir Kopi Ku",
+    "category": "Aksesori",
+    "price": 40000,
+    "stock": 5,
+    "featured": false,
+    "description": "Cangkir keramik dengan logo Kopi Ku, pas untuk menemani seduhan kopi di rumah.",
+    "image": "assets/images/cangkir.jpeg",
+    "imageAlt": "Cangkir keramik Kopi Ku warna krem dengan gagang cokelat"
+  },
+   {
     "id": "paket-seduh-rumahan",
     "name": "Paket Seduh Rumahan",
     "category": "Bundling",
     "price": 75000,
-    "stock": 0,
+    "stock": 6,
     "featured": false,
-    "description": "Kopi 250 gram, filter, dan panduan seduh untuk pemula."
+    "description": "Kopi 250 gram, filter, dan panduan seduh untuk pemula.",
+    "image": "assets/images/paket.jpeg",
+    "imageAlt": "Paket Seduh Rumahan berisi kopi, filter, dan panduan seduh"
   }
 ]

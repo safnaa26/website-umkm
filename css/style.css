@@ -1,12 +1,12 @@
 :root {
   --color-primary: #6f3b1f;
-  --color-primary-strong: #4b2715;
+  --color-primary-strong: #18154b;
   --color-on-primary: #ffffff;
   --color-text: #2f2118;
   --color-muted: #6b5b52;
   --color-surface: #ffffff;
   --color-surface-soft: #fff8f0;
-  --color-border: #dccbbc;
+  --color-border: #bcc4dc;
   --color-focus: #1d4ed8;
   --color-accent: #ffd166;        
   --color-accent-strong: #ffc233; 
@@ -178,6 +178,7 @@ button:hover {
 
 .product-card .price {
   display: inline-block;
+  align-self: flex-start;
   padding: 0.25rem var(--space-3);
   background: var(--color-surface-soft);
   border: 1px solid var(--color-border);
@@ -430,7 +431,7 @@ fieldset label { display: block; margin-bottom: var(--space-1); }
 
 .js-product-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
   gap: var(--space-4);
 }
 
@@ -612,4 +613,77 @@ fieldset label { display: block; margin-bottom: var(--space-1); }
   color: #991b1b;
   background: #fee2e2;
   border-color: #fca5a5;
+}
+.js-product-card { position: relative; }
+
+.js-product-card .product-badge {
+  position: absolute;
+  top: calc(var(--space-4) + var(--space-2));
+  left: calc(var(--space-4) + var(--space-2));
+  z-index: 1;
+  background: var(--color-accent);
+  box-shadow: var(--shadow-card);
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--color-primary);
+  --bs-btn-border-color: var(--color-primary);
+  --bs-btn-hover-bg: var(--color-primary-strong);
+  --bs-btn-hover-border-color: var(--color-primary-strong);
+  --bs-btn-active-bg: var(--color-primary-strong);
+  --bs-btn-active-border-color: var(--color-primary-strong);
+}
+
+.btn-outline-secondary {
+  --bs-btn-color: var(--color-primary);
+  --bs-btn-border-color: var(--color-primary);
+  --bs-btn-hover-bg: var(--color-primary);
+  --bs-btn-hover-border-color: var(--color-primary);
+  --bs-btn-hover-color: var(--color-on-primary);
+  --bs-btn-active-bg: var(--color-primary);
+  --bs-btn-active-border-color: var(--color-primary);
+  --bs-btn-active-color: var(--color-on-primary);
+}
+
+.product-card {
+  border-color: var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.card.product-card {
+  padding: 0;
+  overflow: hidden;
+}
+.card.product-card .card-img-top {
+  border-radius: 0;
+}
+
+.js-product-grid.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+}
+
+h1, h2, h3, h4, h5, h6, .h5 {
+  font-weight: 700;
+}
+
+table {
+  caption-side: top;
+}
+
+.accordion {
+  --bs-accordion-border-color: var(--color-border);
+  --bs-accordion-active-bg: var(--color-accent-soft);
+  --bs-accordion-active-color: var(--color-primary-strong);
+}
+.accordion-button:hover {
+  background-color: var(--color-accent-soft);
+}
+
+.btn:focus-visible,
+.accordion-button:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+  box-shadow: none;
 }
